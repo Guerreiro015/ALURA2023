@@ -1,9 +1,9 @@
  const users = {
   admin: "111111111",     
-  alex: "ecosampa@alex123",
+  vanessa: "vertere@vanessa123",
   vandecir: "vandecir@123",
-  fabio: "fabio@2025ecosampa",
-  renato: "renato@2025ecosampa",
+  fabio: "fabio@2026vertere",
+  renato: "renato@2025vertere",
   fgts: "123",
   inss: "123",
   encargos: "123",
@@ -31,7 +31,7 @@ document.getElementById("loginForm").addEventListener("submit", function (e) {
     setTimeout(() => {
       const destinos = {
         admin: "menu_geral.html",
-        alex: "menu_curriculo.html",
+        vanessa: "menu_geral.html",
         vandecir: "menu_curriculo.html",
         fabio: "menu_curriculo.html",
         renato: "menu_curriculo.html",
